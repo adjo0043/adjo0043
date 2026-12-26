@@ -1,40 +1,36 @@
-# Djousse Tedongmene Alex
+# Alex Djousse Tedongmene
 
-**Actuarial Science Student (ULB)** · Risk Modeling · Quantitative Finance · Scientific Computing
+M.Sc. student in Actuarial Science at the Université libre de Bruxelles (ULB), with a B.Sc. in Mathematics from the University of Namur. I work on mortality, option pricing and numerical methods, mostly in R, Python and C++.
 
----
+[LinkedIn](https://www.linkedin.com/in/alex-djousse-ba6653232)
 
-### About
+## Selected projects
 
-Actuarial science student focused on **stochastic mortality modeling**, **derivative pricing**, and **high-performance numerical computing**. I build transparent, from-scratch statistical and quantitative implementations in **R**, **C++17**, **Python**, and **MATLAB**.
+**[Stochastic mortality modelling](https://github.com/adjo0043/StochasticMortalityModelling)** · `R` · pair project<br>
+Poisson Lee–Carter model written from scratch and fitted to Dutch mortality data, with Denuit–Goderniaux table closure and bootstrap uncertainty. The projections feed annuity prices and a simplified Solvency II SCR.
 
----
+**[COVID-19 epidemic model](https://github.com/adjo0043/Mathematical-Modeling-Of-Infectious-Diseases-V1)** · `C++` `Python`<br>
+Age-structured compartmental model (SEPAIHRD) for Spain. Bayesian calibration by MCMC or NUTS, posterior predictive checks against hospital, ICU and death counts, and scenario analysis.
 
-### Selected Projects
+**[European vs. lookback options](https://github.com/adjo0043/Options-Europeennes-vs-Lookback---Simulations-Monte-Carlo)** · `Python` · pair project<br>
+Closed-form and Monte Carlo prices under Black–Scholes. The study separates sampling noise, which more paths reduce, from time-step bias, which they do not.
 
-#### Actuarial Science & Risk Modeling
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**StochasticMortalityModelling**](https://github.com/adjo0043/StochasticMortalityModelling) | From-scratch Poisson Lee–Carter fit on Dutch HMD data, Denuit–Goderniaux table closure, bootstrap uncertainty, cohort projections, annuity pricing, and simplified Solvency II SCR. | `R` |
-| [**Actuarial-Modeling-of-Human-Mortality**](https://github.com/adjo0043/Actuarial-Modeling-of-Human-Mortality) | End-to-end life-table construction, parametric mortality model comparison, and life insurance pricing from raw demographic data. | `R` |
+**[Option pricing engine](https://github.com/adjo0043/OptionEngine)** · `C++17`<br>
+Black–Scholes, binomial trees with American exercise, and parallel Monte Carlo, with Greeks by finite differences.
 
-#### Quantitative Finance
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**OptionEngine**](https://github.com/adjo0043/OptionEngine) | High-throughput C++17 option pricing engine (Black–Scholes–Merton, Binomial CRR for American options, parallel Monte Carlo & Greeks) using Data-Oriented Design (SoA) and Parallel STL. | `C++17` |
-| [**Options-Europeennes-vs-Lookback---Simulations-Monte-Carlo**](https://github.com/adjo0043/Options-Europeennes-vs-Lookback---Simulations-Monte-Carlo) | Closed-form vs. Monte Carlo pricing of European and floating-strike lookback puts under Black–Scholes, isolating statistical error vs. time-discretization bias. | `Python` |
+**[Life tables and mortality laws](https://github.com/adjo0043/Actuarial-Modeling-of-Human-Mortality)** · `R`<br>
+Life table built from raw Belgian data. De Moivre, Gompertz and Gompertz–Makeham laws are fitted and compared, and the best one prices a whole life insurance.
 
-#### Scientific Computing & Optimization
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**Mathematical-Modeling-Of-Infectious-Diseases-V1**](https://github.com/adjo0043/Mathematical-Modeling-Of-Infectious-Diseases-V1) | Age-structured SEPAIHRD compartmental epidemic model calibrated via Bayesian MCMC on real COVID-19 surveillance data, with posterior predictive checks and scenario analysis. | `C++` `Python` |
-| [**GeneticAlgorithms**](https://github.com/adjo0043/GeneticAlgorithms) | Vectorized genetic algorithm with adaptive mutation and diversity tracking to optimize university exam timetables. | `Python` `NumPy` |
-| [**Equation-Onde-1D**](https://github.com/adjo0043/Equation-Onde-1D) | Numerical resolution of the 1D wave equation via Method of Lines + RK4, stability/convergence analysis, and validation against d'Alembert's analytical solution. | `MATLAB` |
+## In progress
 
----
+Motor third-party liability pricing in `Python`: claim frequency and severity models combined into a pure premium. Pair project, private for now.
 
-### Technical Stack
+## Smaller projects
 
-- **Languages:** C++ (C++17, Parallel STL, CMake) · R · Python · MATLAB · Julia
-- **Quantitative & Actuarial:** Life contingencies, stochastic mortality (Lee–Carter), Solvency II SCR, Black–Scholes, Binomial trees, Monte Carlo simulation, Bayesian MCMC
-- **Tools:** Git · LaTeX · R Markdown · NumPy / SciPy
+- **[GMRES](https://github.com/adjo0043/GMRES)** · `Julia` · effect of restarts and incomplete LU preconditioning on convergence
+- **[1D wave equation](https://github.com/adjo0043/Equation-Onde-1D)** · `MATLAB` · method of lines with Runge–Kutta, checked against d'Alembert's solution
+- **[Student performance](https://github.com/adjo0043/student)** · `R` · linear and logistic regression, model selection by AIC
+
+## Tools
+
+R · Python (NumPy, SciPy, pandas) · C++17 (CMake, Eigen, OpenMP, GoogleTest) · MATLAB · Julia · Git · LaTeX
